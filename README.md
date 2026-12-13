@@ -1,110 +1,110 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/hero.svg" width="100%" alt="Firas Hadj Sassi — développeur en formation"/>
+<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/hero.svg" width="100%" alt="Firas Hadj Sassi — profile"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visiter-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://firas-hadj-sassi.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Contact-111827?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/firas-hadj-sassi/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/firas-hadjsassi)
+<a href="https://firas-hadj-sassi.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/firas-hadj-sassi/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111827?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/firas-hadjsassi"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
 
 ---
 
-## 01 / Profil
+<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/about.svg" width="100%" alt="About me"/>
 
-<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/about.svg" width="100%" alt="Présentation"/>
+Étudiant en **3ème année Licence Informatique de Gestion à la FSEGS**. Je m'intéresse à la création d'applications web et logicielles, de la conception de l'interface à la gestion des données.
 
-Étudiant en **3ème année Licence Informatique de Gestion à la FSEGS**, je m'intéresse à la conception et au développement d'applications web et logicielles.
+| FOCUS | OBJECTIF |
+|:--|:--|
+| Développement | Front-End · Back-End · Bases de données |
+| Parcours | Licence Informatique de Gestion — FSEGS |
+| Recherche | **Stage PFE** |
+| Méthode | Apprendre en construisant des projets concrets |
 
-- **En ce moment :** approfondissement du développement Front-End et Back-End.
-- **Objectif :** intégrer une équipe dans le cadre d'un **stage PFE** et participer à un projet concret.
-- **Approche :** apprendre par la pratique, comprendre les besoins et construire des solutions utiles.
-- **Localisation :** Tunisie.
+---
 
-## 02 / Stack technique
-
-<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/skills.svg" width="100%" alt="Stack technique"/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,java,spring,php,mysql,mongodb,git,github,vscode,postman&theme=light" alt="Technologies"/>
-
-</div>
-
-<sub>Technologies étudiées ou utilisées dans mes projets. Les domaines de pratique évoluent au fil de mes réalisations.</sub>
-
-## 03 / Activité GitHub
-
-<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/stats.svg" width="100%" alt="Activité GitHub"/>
+<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/skills.svg" width="100%" alt="Technology map"/>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=firas-hadjsassi&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111827&icon_color=0D9488&text_color=374151" alt="Statistiques GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firas-hadjsassi&layout=compact&hide_border=true&bg_color=ffffff&title_color=111827&text_color=374151" alt="Langages les plus utilisés"/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=firas-hadjsassi&hide_border=true&background=ffffff&ring=0D9488&fire=F59E0B&currStreakLabel=111827&sideLabels=374151&dates=6B7280" alt="Série de contributions"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,java,spring,php,mysql,mongodb,git,github,vscode,postman&theme=dark" alt="Technologies étudiées et utilisées"/>
 
 </div>
 
-## 04 / Projets sélectionnés
+<sub>Technologies étudiées ou utilisées dans mes projets. Je continue à développer ma pratique.</sub>
 
-<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/projects.svg" width="100%" alt="Projets"/>
+---
+
+<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/stats.svg" width="100%" alt="GitHub activity"/>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=firas-hadjsassi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firas-hadjsassi&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages"/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=firas-hadjsassi&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak"/>
+
+</div>
+
+---
+
+<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/projects.svg" width="100%" alt="Selected projects"/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 — DevTec**
+**01 / DevTec**
 
-Plateforme académique de gestion des stages : suivi des stages, candidatures et conventions.
+Plateforme académique de gestion des stages, candidatures et conventions.
 
-<sub>Java · Spring Boot · React · MariaDB</sub>
+**JAVA · SPRING BOOT · REACT · MARIADB**
 
-[Explorer le projet ↗](https://github.com/firas-hadjsassi/DevTec)
+[OPEN REPOSITORY ↗](https://github.com/firas-hadjsassi/DevTec)
 
 </td>
 <td width="50%" valign="top">
 
-**02 — Portfolio**
+**02 / Portfolio**
 
-Site personnel conçu pour présenter mon profil, mes compétences et mes réalisations.
+Site personnel pour présenter mon parcours, mes compétences et mes réalisations.
 
-<sub>HTML · CSS · JavaScript</sub>
+**HTML · CSS · JAVASCRIPT**
 
-[Explorer le projet ↗](https://github.com/firas-hadjsassi/Portfolio)
+[OPEN REPOSITORY ↗](https://github.com/firas-hadjsassi/Portfolio)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**03 — Gestion_Stages**
+**03 / Gestion_Stages**
 
-Projet de gestion des stages et des informations associées.
+Application de gestion des stages et des informations associées.
 
-[Explorer le projet ↗](https://github.com/firas-hadjsassi/Gestion_Stages)
+[OPEN REPOSITORY ↗](https://github.com/firas-hadjsassi/Gestion_Stages)
 
 </td>
 <td width="50%" valign="top">
 
-**04 — FitClub**
+**04 / FitClub**
 
-Projet web réalisé dans le cadre de mon apprentissage et de mes expérimentations.
+Projet web disponible parmi mes réalisations GitHub.
 
-[Explorer le projet ↗](https://github.com/firas-hadjsassi/FitClub)
+[OPEN REPOSITORY ↗](https://github.com/firas-hadjsassi/FitClub)
 
 </td>
 </tr>
 </table>
 
-## 05 / Me contacter
+---
 
 <div align="center">
 
-**Un projet, une opportunité de stage PFE ou simplement envie d'échanger ?**
+**LET'S BUILD SOMETHING USEFUL.**
 
-[Portfolio](https://firas-hadj-sassi.netlify.app/)　·　[LinkedIn](https://www.linkedin.com/in/firas-hadj-sassi/)　·　[GitHub](https://github.com/firas-hadjsassi)
+[Portfolio](https://firas-hadj-sassi.netlify.app/)　/　[LinkedIn](https://www.linkedin.com/in/firas-hadj-sassi/)　/　[GitHub](https://github.com/firas-hadjsassi)
 
-<sub>Curieux aujourd'hui. Plus compétent demain.</sub>
+<sub>FIRAS HADJ SASSI · INFORMATIQUE DE GESTION · TUNISIA</sub>
 
 </div>
