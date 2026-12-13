@@ -1,4 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17191B"/><stop offset="1" stop-color="#24211D"/></linearGradient><linearGradient id="line"><stop stop-color="#E6A15A"/><stop offset=".55" stop-color="#D97952"/><stop offset="1" stop-color="#63C6B2"/></linearGradient><radialGradient id="glow"><stop stop-color="#D97952" stop-opacity=".25"/><stop offset="1" stop-color="#D97952" stop-opacity="0"/></radialGradient></defs>
-<rect x="3" y="3" width="1094" height="254" rx="25" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/><ellipse cx="1050" cy="20" rx="340" ry="190" fill="url(#glow)"/><path d="M35 215 H1065" stroke="#E6A15A" stroke-opacity=".32"/><circle cx="130" cy="125" r="77" fill="#292725" stroke="#E6A15A" stroke-width="3"/><image href="https://avatars.githubusercontent.com/u/191045282?v=4" x="65" y="60" width="130" height="130" clip-path="url(#clip)"/><defs><clipPath id="clip"><circle cx="130" cy="125" r="65"/></clipPath></defs>
-<text x="245" y="66" fill="#E6A15A" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="5">DEVELOPER PROFILE</text><text x="245" y="112" fill="#F7F1E8" font-family="Arial,sans-serif" font-size="37" font-weight="bold">Firas Hadj Sassi</text><text x="245" y="148" fill="#E7DCCF" font-family="Arial,sans-serif" font-size="21">Étudiant en Informatique de Gestion · FSEGS</text><text x="245" y="181" fill="#B9C9C2" font-family="Arial,sans-serif" font-size="18">Web Development  /  Software  /  Databases</text><rect x="245" y="198" width="220" height="30" rx="15" fill="#3A2B23" stroke="#D97952"/><text x="355" y="218" text-anchor="middle" fill="#F4B477" font-family="Arial,sans-serif" font-size="12" font-weight="bold" letter-spacing="1">OPEN TO PFE OPPORTUNITIES</text><text x="1050" y="238" text-anchor="end" fill="#8F9B94" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">SFAX · TUNISIA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
+<title id="t">Firas Hadj Sassi</title><desc id="d">Bannière éditoriale minimaliste de développeur en formation</desc>
+<rect width="1000" height="300" rx="18" fill="#F3F4F1"/>
+<rect x="0" y="0" width="14" height="300" rx="7" fill="#0D9488"/>
+<circle cx="850" cy="145" r="104" fill="#E2E8E3"/>
+<circle cx="850" cy="145" r="76" fill="none" stroke="#0D9488" stroke-width="1.5"/>
+<circle cx="850" cy="145" r="48" fill="#111827"/>
+<path d="M830 145h40M850 125v40" stroke="#F9FAF7" stroke-width="3" stroke-linecap="round"/>
+<circle cx="930" cy="55" r="8" fill="#F59E0B"/><circle cx="770" cy="235" r="5" fill="#0D9488"/>
+<text x="58" y="55" fill="#0D9488" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">DEVELOPER IN PROGRESS / TUNISIA</text>
+<text x="58" y="135" fill="#111827" font-family="Arial,sans-serif" font-size="48" font-weight="700">Firas Hadj Sassi</text>
+<text x="60" y="177" fill="#374151" font-family="Arial,sans-serif" font-size="20">Étudiant en Informatique de Gestion · FSEGS</text>
+<rect x="58" y="215" width="190" height="34" rx="17" fill="#111827"/>
+<text x="153" y="237" fill="#FFFFFF" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">OPEN TO PFE</text>
+<text x="270" y="237" fill="#6B7280" font-family="Arial,sans-serif" font-size="13">Web · Software · Databases</text>
+<path d="M58 270H650" stroke="#D1D5D0" stroke-width="1"/>
+</svg>
