@@ -1,5 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img">
-<rect width="1000" height="220" rx="8" fill="#0D1117" stroke="#30363D"/><text x="28" y="34" fill="#58A6FF" font-family="monospace" font-size="12">03 / TECHNOLOGY MAP</text>
-<g font-family="monospace"><text x="32" y="78" fill="#F0F6FC" font-size="14">FRONT-END</text><text x="32" y="101" fill="#8B949E" font-size="12">HTML / CSS / JavaScript / React</text><rect x="390" y="66" width="560" height="14" rx="3" fill="#21262D"/><rect x="390" y="66" width="410" height="14" rx="3" fill="#1F6FEB"/>
-<text x="32" y="142" fill="#F0F6FC" font-size="14">BACK-END</text><text x="32" y="165" fill="#8B949E" font-size="12">Node / Express / Java / Spring / PHP</text><rect x="390" y="130" width="560" height="14" rx="3" fill="#21262D"/><rect x="390" y="130" width="335" height="14" rx="3" fill="#238636"/>
-<text x="32" y="206" fill="#F0F6FC" font-size="14">DATA & TOOLS</text><text x="390" y="206" fill="#8B949E" font-size="12">MySQL / MongoDB / Git / GitHub / Postman</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img">
+<rect width="1000" height="210" rx="8" fill="#0D1117" stroke="#30363D"/>
+<text x="28" y="34" fill="#58A6FF" font-family="monospace" font-size="12">03 / TECHNOLOGY MAP</text>
+<g font-family="monospace" font-size="13">
+<text x="32" y="78" fill="#3FB950">01</text><text x="76" y="78" fill="#F0F6FC" font-weight="700">FRONT-END</text>
+<rect x="260" y="56" width="150" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="335" y="78" fill="#C9D1D9" text-anchor="middle">HTML · CSS</text>
+<rect x="422" y="56" width="150" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="497" y="78" fill="#C9D1D9" text-anchor="middle">JavaScript</text>
+<rect x="584" y="56" width="130" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="649" y="78" fill="#C9D1D9" text-anchor="middle">React</text>
+<text x="32" y="132" fill="#3FB950">02</text><text x="76" y="132" fill="#F0F6FC" font-weight="700">BACK-END</text>
+<rect x="260" y="110" width="150" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="335" y="132" fill="#C9D1D9" text-anchor="middle">Node · Express</text>
+<rect x="422" y="110" width="150" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="497" y="132" fill="#C9D1D9" text-anchor="middle">Java · Spring</text>
+<rect x="584" y="110" width="130" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="649" y="132" fill="#C9D1D9" text-anchor="middle">PHP</text>
+<text x="32" y="186" fill="#3FB950">03</text><text x="76" y="186" fill="#F0F6FC" font-weight="700">DATA & TOOLS</text>
+<rect x="260" y="164" width="150" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="335" y="186" fill="#C9D1D9" text-anchor="middle">MySQL · MongoDB</text>
+<rect x="422" y="164" width="150" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="497" y="186" fill="#C9D1D9" text-anchor="middle">Git · GitHub</text>
+<rect x="584" y="164" width="130" height="34" rx="4" fill="#161B22" stroke="#30363D"/><text x="649" y="186" fill="#C9D1D9" text-anchor="middle">Postman</text>
+</g></svg>
