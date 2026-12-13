@@ -1,20 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2c"/><stop offset=".55" stop-color="#101820"/><stop offset="1" stop-color="#102b25"/></linearGradient>
- <linearGradient id="stroke"><stop stop-color="#2788e8"/><stop offset=".52" stop-color="#8556d9"/><stop offset="1" stop-color="#16b89a"/></linearGradient>
- <radialGradient id="blue"><stop stop-color="#287ed2" stop-opacity=".38"/><stop offset="1" stop-color="#287ed2" stop-opacity="0"/></radialGradient>
- <radialGradient id="green"><stop stop-color="#16b88d" stop-opacity=".22"/><stop offset="1" stop-color="#16b88d" stop-opacity="0"/></radialGradient>
-</defs>
-<rect x="3" y="3" width="1094" height="244" rx="24" fill="url(#bg)" stroke="url(#stroke)" stroke-width="2"/>
-<ellipse cx="130" cy="10" rx="360" ry="190" fill="url(#blue)"/><ellipse cx="1000" cy="245" rx="330" ry="180" fill="url(#green)"/>
-<rect x="17" y="17" width="1066" height="216" rx="18" fill="none" stroke="#477da0" stroke-opacity=".35"/>
-<circle cx="125" cy="125" r="72" fill="#182b40" stroke="#4e9ce8" stroke-width="3"/>
-<image href="https://avatars.githubusercontent.com/u/191045282?v=4" x="58" y="58" width="134" height="134" clip-path="url(#avatarClip)"/>
-<defs><clipPath id="avatarClip"><circle cx="125" cy="125" r="65"/></clipPath></defs>
-<text x="230" y="68" fill="#69b5ff" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="4">HELLO, I'M</text>
-<text x="230" y="111" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="34" font-weight="700">Firas Hadj Sassi</text>
-<text x="230" y="145" fill="#d5e2ef" font-family="Arial,sans-serif" font-size="20">Étudiant en Informatique de Gestion · FSEGS</text>
-<text x="230" y="178" fill="#aabed0" font-family="Arial,sans-serif" font-size="17">Développement Web &amp; Logiciel</text>
-<rect x="230" y="195" width="185" height="27" rx="13" fill="#122d43" stroke="#348ed5"/><text x="322" y="213" fill="#8dcaff" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold">À LA RECHERCHE D'UN STAGE PFE</text>
-<text x="1045" y="218" fill="#66859c" text-anchor="end" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">TUNISIA · 2026</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17191B"/><stop offset="1" stop-color="#24211D"/></linearGradient><linearGradient id="line"><stop stop-color="#E6A15A"/><stop offset=".55" stop-color="#D97952"/><stop offset="1" stop-color="#63C6B2"/></linearGradient><radialGradient id="glow"><stop stop-color="#D97952" stop-opacity=".25"/><stop offset="1" stop-color="#D97952" stop-opacity="0"/></radialGradient></defs>
+<rect x="3" y="3" width="1094" height="254" rx="25" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/><ellipse cx="1050" cy="20" rx="340" ry="190" fill="url(#glow)"/><path d="M35 215 H1065" stroke="#E6A15A" stroke-opacity=".32"/><circle cx="130" cy="125" r="77" fill="#292725" stroke="#E6A15A" stroke-width="3"/><image href="https://avatars.githubusercontent.com/u/191045282?v=4" x="65" y="60" width="130" height="130" clip-path="url(#clip)"/><defs><clipPath id="clip"><circle cx="130" cy="125" r="65"/></clipPath></defs>
+<text x="245" y="66" fill="#E6A15A" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="5">DEVELOPER PROFILE</text><text x="245" y="112" fill="#F7F1E8" font-family="Arial,sans-serif" font-size="37" font-weight="bold">Firas Hadj Sassi</text><text x="245" y="148" fill="#E7DCCF" font-family="Arial,sans-serif" font-size="21">Étudiant en Informatique de Gestion · FSEGS</text><text x="245" y="181" fill="#B9C9C2" font-family="Arial,sans-serif" font-size="18">Web Development  /  Software  /  Databases</text><rect x="245" y="198" width="220" height="30" rx="15" fill="#3A2B23" stroke="#D97952"/><text x="355" y="218" text-anchor="middle" fill="#F4B477" font-family="Arial,sans-serif" font-size="12" font-weight="bold" letter-spacing="1">OPEN TO PFE OPPORTUNITIES</text><text x="1050" y="238" text-anchor="end" fill="#8F9B94" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">SFAX · TUNISIA</text></svg>
