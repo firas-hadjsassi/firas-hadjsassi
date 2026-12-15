@@ -1,95 +1,147 @@
 <div align="center">
 
-# FIRAS HADJ SASSI
+<img src="https://raw.githubusercontent.com/firas-hadjsassi/firas-hadjsassi/main/assets/identity.svg" width="100%" alt="Firas Hadj Sassi — developer profile"/>
 
-**Étudiant en Informatique de Gestion · Développement logiciel & web**
-
-FSEGS · Tunisie · Promotion 2026–2027
-
-[PORTFOLIO](https://firas-hadj-sassi.netlify.app/)　/　[LINKEDIN](https://www.linkedin.com/in/firas-hadj-sassi/)　/　[GITHUB](https://github.com/firas-hadjsassi)
-
----
-
-*Je transforme des idées en applications utiles.*
+[PORTFOLIO](https://firas-hadj-sassi.netlify.app/)　　[LINKEDIN](https://www.linkedin.com/in/firas-hadj-sassi/)　　[GITHUB](https://github.com/firas-hadjsassi)
 
 </div>
 
-## PROFIL
+<table>
+<tr>
+<td width="58%" valign="top">
 
-Je suis étudiant en **3ème année de Licence en Informatique de Gestion à la FSEGS**. J'aime comprendre les besoins, structurer les données et développer des applications qui répondent à des problèmes concrets.
+##  WHO I AM
 
-Je m'intéresse particulièrement au développement web full-stack, aux applications de gestion et à la conception de solutions logicielles.
+Étudiant en **3ème année de Licence en Informatique de Gestion à la FSEGS**.
 
-**Objectif actuel** — Trouver un **stage PFE** pour contribuer à un projet réel, approfondir mes compétences et apprendre au contact d'une équipe.
+Je conçois des applications web et des outils de gestion. Ce qui m'intéresse : partir d'un besoin, organiser la logique et construire une solution claire, utile et bien pensée.
 
----
+**En ce moment :** je prépare mon prochain défi professionnel et je recherche un **stage PFE**.
 
-## COMPÉTENCES
+</td>
+<td width="42%" valign="top">
 
-| Domaine | Technologies |
-|:--|:--|
-| **Frontend** | HTML · CSS · JavaScript · React |
-| **Backend** | Node.js · Express.js · Java · Spring Boot · PHP |
-| **Bases de données** | MySQL · MongoDB |
-| **Outils** | Git · GitHub · VS Code · Postman |
+## FOCUS
 
-*Technologies étudiées et utilisées dans des travaux académiques ou projets personnels.*
+**01 — BUILD**  
+Applications web & métier
 
----
+**02 — CONNECT**  
+Frontend, backend & données
 
-## PROJETS SÉLECTIONNÉS
+**03 — IMPROVE**  
+Apprentissage par les projets
 
-### 01 / Gestion de sous-traitance
-Application web de gestion des fournisseurs, des sous-traitants et des fiches de sous-traitance.  
-**Stack :** React · Node.js · Express · MongoDB  
-[Voir le dépôt](https://github.com/firas-hadjsassi/GESTION-SOUTRAITANT)
-
-### 02 / DevTec — Gestion des stages
-Application académique pour organiser les projets, candidatures, conventions et le suivi des stages.  
-**Stack :** Java · Spring Boot · MySQL · React  
-[Voir le dépôt](https://github.com/firas-hadjsassi/DevTec)
-
-### 03 / Gestion_Stages
-Projet de gestion et de suivi des stages réalisé dans le cadre du parcours universitaire.  
-[Voir le dépôt](https://github.com/firas-hadjsassi/Gestion_Stages)
-
-### 04 / Portfolio
-Site personnel présentant mon parcours, mes compétences et mes réalisations.  
-**Stack :** HTML · CSS · JavaScript  
-[Voir le dépôt](https://github.com/firas-hadjsassi/Portfolio) · [Voir le site](https://firas-hadj-sassi.netlify.app/)
-
-### 05 / FitClub
-Projet de développement web autour de l'univers du fitness.  
-[Voir le dépôt](https://github.com/firas-hadjsassi/FitClub)
-
-### 06 / Horloge
-Petit projet web autour d'une horloge.  
-[Voir le dépôt](https://github.com/firas-hadjsassi/Horloge)
+</td>
+</tr>
+</table>
 
 ---
 
-## ACTIVITÉ GITHUB
+## THE TOOLBOX
+
+| FRONTEND | BACKEND | DATA & WORKFLOW |
+|:--|:--|:--|
+| HTML · CSS · JavaScript | Node.js · Express | MySQL · MongoDB |
+| React | Java · Spring Boot | Git · GitHub |
+|  | PHP | VS Code · Postman |
+
+<sub>Technologies pratiquées dans mes projets académiques et personnels.</sub>
+
+---
+
+## SELECTED WORK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 / GESTION DE SOUS-TRAITANCE**
+
+Une application de gestion des fournisseurs, sous-traitants et fiches de sous-traitance.
+
+<sub>React · Node.js · Express · MongoDB</sub>
+
+[OPEN PROJECT ↗](https://github.com/firas-hadjsassi/GESTION-SOUTRAITANT)
+
+</td>
+<td width="50%" valign="top">
+
+**02 / DEVTEC — GESTION DES STAGES**
+
+Une solution académique pour gérer projets, candidatures, conventions et suivi des stages.
+
+<sub>Java · Spring Boot · MySQL · React</sub>
+
+[OPEN PROJECT ↗](https://github.com/firas-hadjsassi/DevTec)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 / GESTION_STAGES**
+
+Projet universitaire autour de l'organisation et du suivi des stages.
+
+[OPEN PROJECT ↗](https://github.com/firas-hadjsassi/Gestion_Stages)
+
+</td>
+<td width="50%" valign="top">
+
+**04 / PERSONAL PORTFOLIO**
+
+Mon espace web pour présenter mon parcours, mes compétences et mes réalisations.
+
+<sub>HTML · CSS · JavaScript</sub>
+
+[REPOSITORY ↗](https://github.com/firas-hadjsassi/Portfolio) · [LIVE WEBSITE ↗](https://firas-hadj-sassi.netlify.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**05 / FITCLUB**
+
+Projet web autour de l'univers du fitness.
+
+[OPEN PROJECT ↗](https://github.com/firas-hadjsassi/FitClub)
+
+</td>
+<td width="50%" valign="top">
+
+**06 / HORLOGE**
+
+Un petit projet web interactif autour du temps.
+
+[OPEN PROJECT ↗](https://github.com/firas-hadjsassi/Horloge)
+
+</td>
+</tr>
+</table>
+
+---
+
+## GITHUB / ACTIVITY
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=firas-hadjsassi&show_icons=false&hide_border=true&bg_color=ffffff&title_color=222222&text_color=555555&rank_icon=none" alt="Statistiques GitHub"/>
-
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firas-hadjsassi&layout=compact&hide_border=true&bg_color=ffffff&title_color=222222&text_color=555555" alt="Langages les plus utilisés"/>
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=firas-hadjsassi&hide_border=true&bg_color=F2EEE6&title_color=20201E&text_color=55514B&icon_color=E84C2A&show_icons=true&hide=contribs" alt="GitHub overview"/>
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firas-hadjsassi&layout=compact&hide_border=true&bg_color=F2EEE6&title_color=20201E&text_color=55514B" alt="Most used languages"/>
 
 </div>
 
 ---
 
-## CONTACT
-
-Je suis ouvert aux échanges autour du développement, aux collaborations académiques et aux opportunités de **stage PFE**.
-
-- **Portfolio :** [firas-hadj-sassi.netlify.app](https://firas-hadj-sassi.netlify.app/)
-- **LinkedIn :** [linkedin.com/in/firas-hadj-sassi](https://www.linkedin.com/in/firas-hadj-sassi/)
-- **GitHub :** [github.com/firas-hadjsassi](https://github.com/firas-hadjsassi)
-
 <div align="center">
 
-*Merci d'avoir consulté mon profil.*
+## LET'S MAKE SOMETHING USEFUL.
+
+Disponible pour échanger autour d'un projet, d'une collaboration ou d'une opportunité de **stage PFE**.
+
+**[VISIT MY PORTFOLIO](https://firas-hadj-sassi.netlify.app/)　·　[CONNECT ON LINKEDIN](https://www.linkedin.com/in/firas-hadj-sassi/)**
+
+<sub>FIRAS HADJ SASSI　/　FSEGS　/　TUNISIA</sub>
 
 </div>
