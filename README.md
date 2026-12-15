@@ -4,7 +4,7 @@
 
 <a href="https://firas-hadj-sassi.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-101827?style=for-the-badge&logo=googlechrome&logoColor=7DE3E8" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/firas-hadj-sassi/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-101827?style=for-the-badge&logo=linkedin&logoColor=9B8CFF" alt="LinkedIn"/></a>
-<a href="mailto:"><img src="https://img.shields.io/badge/OPEN_TO-PFE_OPPORTUNITIES-101827?style=for-the-badge&logo=github&logoColor=7DE3E8" alt="Open to PFE opportunities"/></a>
+<img src="https://img.shields.io/badge/OPEN_TO-PFE_OPPORTUNITIES-101827?style=for-the-badge&logo=github&logoColor=7DE3E8" alt="Open to PFE opportunities"/>
 
 </div>
 
