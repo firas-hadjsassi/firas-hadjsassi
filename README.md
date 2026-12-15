@@ -48,21 +48,19 @@ Test, refine and keep learning.
 </tr>
 </table>
 
-## 🧩 TECH STACK
+## 💻 LANGUAGES & TECHNOLOGIES
 
 <div align="center">
 
-**Frontend**
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,java,spring,php,flutter,mysql,mongodb&theme=dark" alt="HTML5, CSS3, JavaScript, React, Node.js, Express, Java, Spring Boot, PHP, Flutter, MySQL and MongoDB"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML CSS JavaScript React"/>
+</div>
 
-**Backend**
+## 🛠️ TOOLS
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,php&theme=dark" alt="Node.js Express Java Spring PHP"/>
+<div align="center">
 
-**Database · Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,postman&theme=dark" alt="MySQL MongoDB Git GitHub VS Code Postman"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,mysql&theme=dark" alt="Git, GitHub, Visual Studio Code, IntelliJ IDEA, Postman and MySQL Workbench"/>
 
 </div>
 
