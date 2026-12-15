@@ -4,7 +4,7 @@
 
 <a href="https://firas-hadj-sassi.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-FF8F76?style=for-the-badge&logo=googlechrome&logoColor=211C3A" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/firas-hadj-sassi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C8B6FF?style=for-the-badge&logo=linkedin&logoColor=211C3A" alt="LinkedIn"/></a>
-<a href="mailto:hadjsassi.firas@gmail.com"><img src="https://img.shields.io/badge/Contact-Say_hello-A8E6CF?style=for-the-badge&logo=gmail&logoColor=211C3A" alt="Contact"/></a>
+<a href="https://github.com/firas-hadjsassi?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-A8E6CF?style=for-the-badge&logo=github&logoColor=211C3A" alt="Projects"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=2800&pause=800&color=C8B6FF&center=true&vCenter=true&width=700&lines=Full-stack+web+development;Building+useful+management+applications;Always+learning%2C+always+building" alt="Animated introduction"/>
 
@@ -107,13 +107,11 @@ Fitness club website with dedicated pages for services, pricing, information and
 </td>
 <td width="50%" valign="top">
 
-### 🕒 Horloge Digitale
+### 📁 More projects
 
-Interactive clock with multilingual support, seasonal themes, location and light/dark modes.
+Explore my other repositories, experiments and academic work.
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="34" alt="HTML CSS JavaScript"/>
-
-[**Explore repository ↗**](https://github.com/firas-hadjsassi/Horloge)
+[**Browse all repositories ↗**](https://github.com/firas-hadjsassi?tab=repositories)
 
 </td>
 </tr>
