@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Firas Hadj Sassi — developer</title>
+<desc id="desc">Editorial identity poster in warm paper, ink black and vermilion.</desc>
+<rect width="1200" height="340" fill="#F2EEE6"/>
+<rect x="0" y="0" width="18" height="340" fill="#E84C2A"/>
+<g fill="#20201E" font-family="Arial, Helvetica, sans-serif">
+<text x="64" y="54" font-size="17" font-weight="700" letter-spacing="5">PORTFOLIO / 2026—27</text>
+<text x="60" y="178" font-size="104" font-weight="900" letter-spacing="-6">FIRAS</text>
+<text x="62" y="264" font-size="76" font-weight="900" letter-spacing="-3">HADJ SASSI.</text>
+<text x="66" y="310" font-size="17" letter-spacing="2">INFORMATIQUE DE GESTION  ·  FSEGS  ·  TUNISIA</text>
+</g>
+<g transform="translate(900 46)">
+<rect width="236" height="236" fill="#E84C2A"/>
+<path d="M0 0H236V236H0Z" fill="none" stroke="#20201E" stroke-width="2"/>
+<path d="M24 24H212V212H24Z" fill="none" stroke="#F2EEE6" stroke-width="2"/>
+<path d="M24 118H212M118 24V212" stroke="#F2EEE6" stroke-width="2"/>
+<circle cx="118" cy="118" r="44" fill="#F2EEE6"/>
+<path d="M118 74V162M74 118H162" stroke="#20201E" stroke-width="7"/>
+</g>
+<text x="904" y="315" fill="#20201E" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">BUILD / LEARN / CREATE</text>
+</svg>
